@@ -1,0 +1,186 @@
+{
+  "source_url": "https://www.laliga.com/estadisticas/laliga-easports/goleadores",
+  "rows": [
+    {
+      "nombre": "Mbappé",
+      "nombre_url": "https://www.laliga.com/jugador/kylian-mbappe-lottin",
+      "equipo": "RMA",
+      "equipo_url": "https://www.laliga.com/clubes/real-madrid/estadisticas",
+      "gaf": 23,
+      "pj": 24,
+      "gpp": 0.96
+    },
+    {
+      "nombre": "Muriqi",
+      "nombre_url": "https://www.laliga.com/jugador/vedat-muriqi",
+      "equipo": "MLL",
+      "equipo_url": "https://www.laliga.com/clubes/rcd-mallorca/estadisticas",
+      "gaf": 18,
+      "pj": 28,
+      "gpp": 0.64
+    },
+    {
+      "nombre": "Lamine Yamal",
+      "nombre_url": "https://www.laliga.com/jugador/lamine-yamal",
+      "equipo": "BAR",
+      "equipo_url": "https://www.laliga.com/clubes/fc-barcelona/estadisticas",
+      "gaf": 14,
+      "pj": 25,
+      "gpp": 0.56
+    },
+    {
+      "nombre": "Budimir",
+      "nombre_url": "https://www.laliga.com/jugador/budimir",
+      "equipo": "OSA",
+      "equipo_url": "https://www.laliga.com/clubes/c-a-osasuna/estadisticas",
+      "gaf": 14,
+      "pj": 28,
+      "gpp": 0.5
+    },
+    {
+      "nombre": "Ferran",
+      "nombre_url": "https://www.laliga.com/jugador/ferran",
+      "equipo": "BAR",
+      "equipo_url": "https://www.laliga.com/clubes/fc-barcelona/estadisticas",
+      "gaf": 12,
+      "pj": 26,
+      "gpp": 0.46
+    },
+    {
+      "nombre": "Oyarzabal",
+      "nombre_url": "https://www.laliga.com/jugador/oyarzabal",
+      "equipo": "RSO",
+      "equipo_url": "https://www.laliga.com/clubes/real-sociedad/estadisticas",
+      "gaf": 12,
+      "pj": 26,
+      "gpp": 0.46
+    },
+    {
+      "nombre": "Raphinha",
+      "nombre_url": "https://www.laliga.com/jugador/raphinha",
+      "equipo": "BAR",
+      "equipo_url": "https://www.laliga.com/clubes/fc-barcelona/estadisticas",
+      "gaf": 11,
+      "pj": 20,
+      "gpp": 0.55
+    },
+    {
+      "nombre": "Borja",
+      "nombre_url": "https://www.laliga.com/jugador/b-iglesias",
+      "equipo": "CEL",
+      "equipo_url": "https://www.laliga.com/clubes/rc-celta/estadisticas",
+      "gaf": 11,
+      "pj": 26,
+      "gpp": 0.42
+    },
+    {
+      "nombre": "Vini Jr.",
+      "nombre_url": "https://www.laliga.com/jugador/vini-jr",
+      "equipo": "RMA",
+      "equipo_url": "https://www.laliga.com/clubes/real-madrid/estadisticas",
+      "gaf": 11,
+      "pj": 28,
+      "gpp": 0.39
+    },
+    {
+      "nombre": "Lewandowski",
+      "nombre_url": "https://www.laliga.com/jugador/robert-lewandowski",
+      "equipo": "BAR",
+      "equipo_url": "https://www.laliga.com/clubes/fc-barcelona/estadisticas",
+      "gaf": 11,
+      "pj": 24,
+      "gpp": 0.46
+    },
+    {
+      "nombre": "De Frutos",
+      "nombre_url": "https://www.laliga.com/jugador/de-frutos-1",
+      "equipo": "RAY",
+      "equipo_url": "https://www.laliga.com/clubes/rayo-vallecano/estadisticas",
+      "gaf": 10,
+      "pj": 27,
+      "gpp": 0.37
+    },
+    {
+      "nombre": "Sørloth",
+      "nombre_url": "https://www.laliga.com/jugador/alexander-sorloth",
+      "equipo": "ATM",
+      "equipo_url": "https://www.laliga.com/clubes/atletico-de-madrid/estadisticas",
+      "gaf": 10,
+      "pj": 28,
+      "gpp": 0.36
+    },
+    {
+      "nombre": "A. Moleiro",
+      "nombre_url": "https://www.laliga.com/jugador/a-moleiro",
+      "equipo": "VIL",
+      "equipo_url": "https://www.laliga.com/clubes/villarreal-cf/estadisticas",
+      "gaf": 9,
+      "pj": 28,
+      "gpp": 0.32
+    },
+    {
+      "nombre": "Hugo Duro",
+      "nombre_url": "https://www.laliga.com/jugador/hugo-duro",
+      "equipo": "VAL",
+      "equipo_url": "https://www.laliga.com/clubes/valencia-cf/estadisticas",
+      "gaf": 9,
+      "pj": 28,
+      "gpp": 0.32
+    },
+    {
+      "nombre": "Lucas Boyé",
+      "nombre_url": "https://www.laliga.com/jugador/lucas-boye",
+      "equipo": "ALA",
+      "equipo_url": "https://www.laliga.com/clubes/d-alaves/estadisticas",
+      "gaf": 9,
+      "pj": 23,
+      "gpp": 0.39
+    },
+    {
+      "nombre": "Mikautadze",
+      "nombre_url": "https://www.laliga.com/jugador/georges-mikautadze",
+      "equipo": "VIL",
+      "equipo_url": "https://www.laliga.com/clubes/villarreal-cf/estadisticas",
+      "gaf": 9,
+      "pj": 24,
+      "gpp": 0.38
+    },
+    {
+      "nombre": "Vanat",
+      "nombre_url": "https://www.laliga.com/jugador/vladyslav-vanat",
+      "equipo": "GIR",
+      "equipo_url": "https://www.laliga.com/clubes/girona-fc/estadisticas",
+      "gaf": 9,
+      "pj": 26,
+      "gpp": 0.35
+    },
+    {
+      "nombre": "Gerard",
+      "nombre_url": "https://www.laliga.com/jugador/gerard",
+      "equipo": "VIL",
+      "equipo_url": "https://www.laliga.com/clubes/villarreal-cf/estadisticas",
+      "gaf": 8,
+      "pj": 15,
+      "gpp": 0.53
+    },
+    {
+      "nombre": "Guedes",
+      "nombre_url": "https://www.laliga.com/jugador/guedes",
+      "equipo": "RSO",
+      "equipo_url": "https://www.laliga.com/clubes/real-sociedad/estadisticas",
+      "gaf": 8,
+      "pj": 29,
+      "gpp": 0.28
+    },
+    {
+      "nombre": "J.alvarez",
+      "nombre_url": "https://www.laliga.com/jugador/julian-alvarez",
+      "equipo": "ATM",
+      "equipo_url": "https://www.laliga.com/clubes/atletico-de-madrid/estadisticas",
+      "gaf": 8,
+      "pj": 29,
+      "gpp": 0.28
+    }
+  ],
+  "rows_count": 20
+}
